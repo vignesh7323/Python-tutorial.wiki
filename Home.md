@@ -25,12 +25,12 @@ Note : Python files should save as .py extension but no need to worry that in li
 Let's see basics of Pyton:
 ---------------------------
 
-1.Variables
-2.Strings
-3.String formatting 
-4.Built-in-function
-5.Introduction to OOP
-6.Methods 
+* Variables
+* Strings
+* String formatting 
+* Built-in-function
+* Introduction to OOP
+* Methods 
 
 Variables
 ----------
