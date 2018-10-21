@@ -133,4 +133,14 @@ Eg : name= 'Vicky' * 3
      print(name)  # O/P - > Vicky Vicky Vicky
 
      
-      
+The str() Function
+-------------------
+
+It will convert the data into string format 
+
+Eg : age = 23 
+     
+     print('I am vikcy and my age is ' + str(age) + '.') # o/p -> I am vikcy and my age is 23
+Here the integer is 23 but the str() converted the integer into string format
+
+     
