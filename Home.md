@@ -151,4 +151,30 @@ Python uses C-style string formatting to create new, formatted strings
 
 Eg : print('I {0} {1}. {1} {0}s me.'.format('love', 'Python')) # {0} refers to 'love and {1} refers to Python  
      O/P -> I love Python. Python loves me.
-     
+    
+Formatting Strings Alignment
+----------------------------
+
+< Left
+
+^ Center
+
+> Right
+
+Formatting Strings - Data Types
+--------------------------------
+
+f Float
+
+.Nf N = The number of decimal places
+
+Getting User Input
+------------------
+
+Get the users input
+input() Accepts Standard Input
+
+Eg : Name=input('enter your name:')
+print(Name) #O/P -> enter your name:vignesh
+                    vignesh
+
