@@ -175,6 +175,7 @@ Get the users input
 input() Accepts Standard Input
 
 Eg : Name=input('enter your name:')
+
 print(Name) #O/P -> enter your name:vignesh
                     vignesh
 
