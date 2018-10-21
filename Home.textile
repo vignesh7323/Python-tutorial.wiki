@@ -49,9 +49,20 @@ first3letters='ABC'
 First_three_letters='ABC'
 firstThreeLetters='ABC'
 
+Name='Vicky' # Vicky was stored in the variable Name
+print(Name) #o/p -> Vicky
+print('Name') #o/p -> Name ( it will print the string mentioned inside '' ) 
+
 String:
-------
- 
+-------
+
+In Python string should be surrounded by quotes # 'String' or "String"
+Fruit="Apple"
+Fruit='Apple'
+Why and where we use '' and "" 
+Eg : 'she said."This is great"'
+     "That is great"
+
 
 
 
