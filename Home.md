@@ -127,8 +127,11 @@ Repeating Strings
 -----------------
 
 It will repeat the string 
+
 Eg : name= 'Vicky' * 3
-     print(name) # O/P - > Vicky Vicky Vicky
+
+     print(name) 
+# O/P - > Vicky Vicky Vicky
 
      
       
