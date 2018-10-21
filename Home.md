@@ -1,6 +1,6 @@
 Welcome to the Python-tutorial wiki!
 
-Arthur : Vignesh 
+#Arthur : Vignesh 
 
 Python is an most powerful programming language and it is open source
 In industries most codes are written in python2
@@ -10,7 +10,7 @@ Because it was compatible with all python2 codes and with much of pyhon3 syntax
 You can download python source code in : https://www.python.org/
 You can practice python in Jupyner notbook : http://jupyter.org/
 
-Downloading Python in Linux ( Cent-OS ):
+#Downloading Python in Linux ( Cent-OS ):
 
 By default Python2 was available on linux to check use cmd : $python --version
 
