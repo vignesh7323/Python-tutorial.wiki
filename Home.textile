@@ -63,6 +63,24 @@ Why and where we use '' and ""
 Eg : 'she said."This is great"'
      "That is great"
 
+Indexing:
+---------
 
+String=VICKY
+0=V 1=I C=2 K=3 K=4 Y=5
+V index is 0
+I index is 1 .......
+
+print(string[0]) # o/p -> V
+
+Function:
+--------
+
+It is an Section of code that can be reused in program
+A function is an name that can be called or can be executed by that name
+Example print() function can print string
+len() function can count the number of letters in the string
+Eg : name=vicky
+     print(len(name)) o/p -> 5 # count the string and gives the output
 
 
