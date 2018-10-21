@@ -73,6 +73,11 @@ I index is 1 .......
 
 print(string[0]) # o/p -> V
 
+String: a p p l e
+Index : 0 1 2 3 4
+a = 'apple'[0]
+e = 'apple'[4]
+
 Function:
 --------
 
@@ -83,4 +88,25 @@ len() function can count the number of letters in the string
 Eg : name=vicky
      print(len(name)) o/p -> 5 # count the string and gives the output
 
+
+Basic OOP
+----------:
+Everything in Python is an object
+Every object has a type
+'apple' is an object of type "str"
+'apple' is a string object
+fruit = 'apple' # fruit is a string object
+Methods are functions run against an object
+
+The lower() String Method
+--------------------------
+
+It will convert the string into lower string 
+Eg : name= 'Vicky'
+     print(name.lower()) -> O/p : vicky # V is converted to lower string as v
+
+The upper() String Method # Same as above it will convert the lower string into upper string
+
+String Concatenation
+--------------------
 
