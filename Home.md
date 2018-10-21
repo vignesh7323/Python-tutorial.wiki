@@ -91,12 +91,12 @@ Eg : name=vicky
 
 Basic OOP
 ----------:
-1.Everything in Python is an object
-2.Every object has a type
-3.'apple' is an object of type "str"
-4.'apple' is a string object
-5.fruit = 'apple' # fruit is a string object
-6.Methods are functions run against an object
+* 1.Everything in Python is an object
+* 2.Every object has a type
+* 3.'apple' is an object of type "str"
+* 4.'apple' is a string object
+* 5.fruit = 'apple' # fruit is a string object
+* 6.Methods are functions run against an object
 
 The lower() String Method
 --------------------------
@@ -110,3 +110,11 @@ The upper() String Method # Same as above it will convert the lower string into 
 String Concatenation
 --------------------
 
+Combining strings  
+Eg : print('I ' + 'love ' + 'India.') # O/P -> I love India.
+
+first="I"
+second = 'love'
+third = 'India'
+sentence = first + ' ' + second + ' ' + third + '.'
+print(sentence) # o/p -> I love India .
