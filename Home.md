@@ -91,12 +91,12 @@ Eg : name=vicky
 
 Basic OOP
 ----------:
-Everything in Python is an object
-Every object has a type
-'apple' is an object of type "str"
-'apple' is a string object
-fruit = 'apple' # fruit is a string object
-Methods are functions run against an object
+1.Everything in Python is an object
+2.Every object has a type
+3.'apple' is an object of type "str"
+4.'apple' is a string object
+5.fruit = 'apple' # fruit is a string object
+6.Methods are functions run against an object
 
 The lower() String Method
 --------------------------
