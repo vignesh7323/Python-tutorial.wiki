@@ -145,4 +145,10 @@ Eg : age = 23
      print('I am vikcy and my age is ' + str(age) + '.') # o/p -> I am vikcy and my age is 23
 Here the integer is 23 but the str() converted the integer into string format
 
+Formatting Strings
+-------------------
+Python uses C-style string formatting to create new, formatted strings
+
+Eg : print('I {0} {1}. {1} {0}s me.'.format('love', 'Python')) # {0} refers to 'love and {1} refers to Python  
+     O/P -> I love Python. Python loves me.
      
