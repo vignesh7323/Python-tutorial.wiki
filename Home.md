@@ -114,7 +114,11 @@ Combining strings
 Eg : print('I ' + 'love ' + 'India.') # O/P -> I love India.
 
 first="I"
+
 second = 'love'
+
 third = 'India'
+
 sentence = first + ' ' + second + ' ' + third + '.'
+
 print(sentence) # o/p -> I love India .
