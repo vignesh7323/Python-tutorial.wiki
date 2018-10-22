@@ -180,21 +180,22 @@ print(Name) #O/P -> enter your name:vignesh
 
                     vignesh
 
-`Simple calculator program:`
+Simple calculator program:
+==========================
 
-`def calculator():`
-    `a=int(input('Enter first number: '))`
-    `b=int(input('Enter second number: '))`
-    `choice=input('Enter your choice(1=add,2=sub,3=mul,4=div):')`
-    `print('your choice is',choice)`
-    `if choice == '1':`
-        `print('result of add is',int(a)+int(b))`
-    `elif choice == '2':`
-        `print('result of sub is',int(a)-int(b))`
-    `elif choice == '3':`
-        `print('result of mul is',int(a)*int(b))`
-    `elif choice == '4':`
-        `print('result of div is',int(a)/int(b))`
-    `else:`
-        `print("Invalid Input")`
-`calculator()`
+def calculator():
+    a=int(input('Enter first number: '))
+    b=int(input('Enter second number: '))
+    choice=input('Enter your choice(1=add,2=sub,3=mul,4=div):')
+    print('your choice is',choice)
+    if choice == '1':
+        print('result of add is',int(a)+int(b))
+    elif choice == '2':
+        print('result of sub is',int(a)-int(b))
+    elif choice == '3':
+        print('result of mul is',int(a)*int(b))
+    elif choice == '4':
+        print('result of div is',int(a)/int(b))
+    else:
+        print("Invalid Input")
+calculator()
