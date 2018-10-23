@@ -214,3 +214,86 @@ def calculator():
         print("Invalid Input")
 
 calculator()
+
+
+Operators:
+-----------
+
+*  Booleans
+*  Comparators
+*  Order of operations
+*  Code blocks
+*  Conditionals
+
+Boolean:
+
+While assigning boolean to a variable don't mention quotes ''
+
+Since quotes are used to mention string 
+
+Eg : a_boolean = True
+    
+     Other_boolean = False
+  
+     print(a_boolean)
+   
+     print(Other_boolean)
+
+     O/p -> True
+
+            False
+
+comparators 
+===========
+
+Operator        Description 
+
+==              Equal to
+
+>               Greater than
+
+>=              Greater than or equal to
+
+<               Less than
+
+<=              Less than or equal to
+
+!=             Not equal
+
+
+Boolean operators
+==================
+
+and -> Evaluates to True if both statements are True otherwise evaluates to False 
+
+or  -> Evaluates to True if either of the statements is True 
+
+not -> Evaluates to the opposite of the statements 
+
+Truth table
+============
+
+True and True = True
+
+True and False = False
+
+False and True = False
+
+False and False = False 
+
+True or False = True
+
+False or True = True 
+
+False or False = False
+
+Conditionals:
+============
+
+if 37<40: #boolean is true 
+
+   print('Thirty-seven is less than Forty') # Execute the print statement
+
+print('Have a nice day') # This print statement will also print because it was outside the function
+
+
